@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="utf-8">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinner Selector</title>
+    <meta name="description" content="Your food-selectiong helper.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Dinner Selector</h1>
+    <h2>Your food-selectiong helper</h2>
+    <nav>
+        <a href="#westernfood">西餐</a> 
+        <a href="#chinesefood">中餐</a> 
+        <a href="#fastfood">速食</a>
+    </nav>
+    
+<section class="westernfood">
+    <h2 id="westernfood">Western Food Selector</h2> 
+    <p>按下按鈕來選擇晚餐</p>
+    <button onclick="suggestWesternFood()">建議西餐</button>
+    <p id="westernFoodResult"></p>
+</section>
+
+<section class="chinesefood">
+    <h2 id="chinesefood">Chinese Food Selector</h2> 
+    <p>按下按鈕來選擇晚餐</p>
+    <button onclick="suggestChineseFood()">建議中餐</button>
+    <p id="chineseFoodResult"></p>
+</section>
+
+<section class="fastfood">
+    <h2 id="fastfood">Fast Food Selector</h2> 
+    <p>按下按鈕來選擇晚餐</p>
+    <button onclick="suggestFastFood()">建議速食</button>
+    <p id="fastFoodResult"></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 T1MMXH0N9 Dinner Selector. All rights reserved.</p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
